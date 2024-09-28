@@ -1,7 +1,7 @@
 ![Banner](https://github.com/equipeAdalove/API-SEMESTRE2/blob/Sprint-1/Documenta%C3%A7%C3%A3o/Assets/Banner%20-%20projeto%20(1).png)
 
 # Seja Bem-vindo(a) ao Wiki do projeto
-1. [O que é o Software: Análise de Relatórios de Casos Clínicos? ](https://github.com/equipeAdalove/API-SEMESTRE2)
+1. [O que é o Software: Análise de Relatórios de Casos Clínicos? ](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/1.-O-que-%C3%A9-o-Software:-An%C3%A1lise-de-Relat%C3%B3rios-de-Casos-Cl%C3%ADnicos%3F)
 2. [Arquitetura do Sistema e Como ele funciona? ](https://github.com/equipeAdalove/API-SEMESTRE2)
 3. [Ferramentas Utilizadas ](https://github.com/equipeAdalove/API-SEMESTRE2)
 4. [Guia de uso ](https://github.com/equipeAdalove/API-SEMESTRE2)
