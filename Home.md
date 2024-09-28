@@ -3,13 +3,17 @@
 # Seja Bem-vindo(a) ao Wiki do projeto
 1. [Introdução](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/1.-Introdu%C3%A7%C3%A3o)
 2. [Arquitetura do Software e Como ele funciona?](https://github.com/equipeAdalove/API-SEMESTRE2)
-3. [Design da Interface]
-4. [Processo de Desenvolvimento]
+3. [Design da Interface](https://github.com/equipeAdalove/API-SEMESTRE2)
+4. [Processo de Desenvolvimento](https://github.com/equipeAdalove/API-SEMESTRE2)
+5. [Riscos e Trade-Offs](https://github.com/equipeAdalove/API-SEMESTRE2)
 3. [Manual do Usuário](https://github.com/equipeAdalove/API-SEMESTRE2)
 5. [Segurança e Privacidade](https://github.com/equipeAdalove/API-SEMESTRE2)
+6. [Glossário] (https://github.com/equipeAdalove/API-SEMESTRE2)
 
 
 # Sobre a AdaLove
+A organização foi fundada por estudantes da Faculdade de Tecnologia - Prof. Jessen Vidal, do curso Análise e Desenvolvimento de Sistemas
+
 
 > :chess_pawn: **Missão:** Desbravar os horizontes da inovação tecnológica, oferecendo **soluções eficazes que impulsionam o sucesso e a transformação digital.** Com uma abordagem ágil e apaixonada, nossa equipe busca **não apenas resolver problemas, mas também inspirar mudanças positivas.**
 
