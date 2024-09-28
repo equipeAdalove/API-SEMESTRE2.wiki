@@ -1,7 +1,7 @@
 ![Banner](https://github.com/equipeAdalove/API-SEMESTRE2/blob/Sprint-1/Documenta%C3%A7%C3%A3o/Assets/Banner%20-%20projeto%20(1).png)
 
 # Seja Bem-vindo(a) ao Wiki do projeto
-1. [Introdução]
+1. [Introdução](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/1.-Introdu%C3%A7%C3%A3o)
 2. [Arquitetura do Software e Como ele funciona?](https://github.com/equipeAdalove/API-SEMESTRE2)
 3. [Design da Interface]
 4. [Processo de Desenvolvimento]
