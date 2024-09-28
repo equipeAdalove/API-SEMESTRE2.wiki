@@ -8,7 +8,7 @@
 5. [Riscos e Trade-Offs](https://github.com/equipeAdalove/API-SEMESTRE2)
 3. [Manual do Usuário](https://github.com/equipeAdalove/API-SEMESTRE2)
 5. [Segurança e Privacidade](https://github.com/equipeAdalove/API-SEMESTRE2)
-6. [Glossário] (https://github.com/equipeAdalove/API-SEMESTRE2)
+6. [Glossário](https://github.com/equipeAdalove/API-SEMESTRE2)
 
 
 # Sobre a AdaLove
