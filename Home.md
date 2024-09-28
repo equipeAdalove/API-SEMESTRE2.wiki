@@ -2,7 +2,7 @@
 
 # Seja Bem-vindo(a) ao Wiki do projeto
 1. [Introdução](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/1.-Introdu%C3%A7%C3%A3o)
-2. [Arquitetura do Software e Como ele funciona?](https://github.com/equipeAdalove/API-SEMESTRE2)
+2. [Arquitetura do Software](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/2.-Arquitetura-do-Sistema)
 3. [Design da Interface](https://github.com/equipeAdalove/API-SEMESTRE2)
 4. [Processo de Desenvolvimento](https://github.com/equipeAdalove/API-SEMESTRE2)
 5. [Riscos e Trade-Offs](https://github.com/equipeAdalove/API-SEMESTRE2)
