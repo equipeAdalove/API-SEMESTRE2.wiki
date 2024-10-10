@@ -10,7 +10,7 @@
 7. [Guia do Usuário](https://github.com/equipeAdalove/API-SEMESTRE2)
 8. [Histórico de Versões (Changelog)o](https://github.com/equipeAdalove/API-SEMESTRE2)
 9. [Gestão de Segurança e Acesso](https://github.com/equipeAdalove/API-SEMESTRE2)
-5. [Referências e Glossário](https://github.com/equipeAdalove/API-SEMESTRE2)
+10. [Referências e Glossário](https://github.com/equipeAdalove/API-SEMESTRE2)
 
 
 # Sobre a AdaLove
