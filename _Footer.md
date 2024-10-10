@@ -1,1 +1,1 @@
-## © 2024 Adalove.
+## MindDoc Analyzer - © 2024 Adalove.
