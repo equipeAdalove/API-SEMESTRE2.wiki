@@ -1,14 +1,16 @@
 ![Banner](https://github.com/equipeAdalove/API-SEMESTRE2/blob/Sprint-1/Documenta%C3%A7%C3%A3o/Assets/Banner%20-%20projeto%20(1).png)
 
 # Seja Bem-vindo(a) ao Wiki do projeto
-1. [Introdução](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/1.-Introdu%C3%A7%C3%A3o)
-2. [Arquitetura do Software](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/2.-Arquitetura-do-Sistema)
-3. [Design da Interface](https://github.com/equipeAdalove/API-SEMESTRE2)
-4. [Processo de Desenvolvimento](https://github.com/equipeAdalove/API-SEMESTRE2)
-5. [Riscos e Trade-Offs](https://github.com/equipeAdalove/API-SEMESTRE2)
-3. [Manual do Usuário](https://github.com/equipeAdalove/API-SEMESTRE2)
-5. [Segurança e Privacidade](https://github.com/equipeAdalove/API-SEMESTRE2)
-6. [Glossário](https://github.com/equipeAdalove/API-SEMESTRE2)
+1. [Visão Geral](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/1.-Introdu%C3%A7%C3%A3o)
+2. [Requisitos](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/1.-Introdu%C3%A7%C3%A3o)
+3. [Arquitetura do Software](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/2.-Arquitetura-do-Sistema)
+4. [Riscos e Trade-Offs](https://github.com/equipeAdalove/API-SEMESTRE2)
+5. [Design da Interface](https://github.com/equipeAdalove/API-SEMESTRE2)
+6. [Guia de Instalação e Configuração](https://github.com/equipeAdalove/API-SEMESTRE2)
+7. [Guia do Usuário](https://github.com/equipeAdalove/API-SEMESTRE2)
+8. [Histórico de Versões (Changelog)o](https://github.com/equipeAdalove/API-SEMESTRE2)
+9. [Gestão de Segurança e Acesso](https://github.com/equipeAdalove/API-SEMESTRE2)
+5. [Referências e Glossário](https://github.com/equipeAdalove/API-SEMESTRE2)
 
 
 # Sobre a AdaLove
