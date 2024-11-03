@@ -5,12 +5,11 @@
 2. [Requisitos](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/2.-Requisitos)
 3. [Arquitetura do Software](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/3.-Arquitetura-do-Sistema)
 4. [Design da Interface](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/4.-Design-da-Interface)
-5. [Testes do Software](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/5.-Testes-do-Software)
-6. [Guia de Instalação e Configuração](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/6.-Guia-de-Instala%C3%A7%C3%A3o-e-Configura%C3%A7%C3%A3o)
-7. [Histórico de Versões (Changelog)](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/7.-Changelog)
-8. [Manual do Usuário](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/8.-Manual-do-Usu%C3%A1rio)
-9. [Gestão de Segurança e Acesso](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/9.-Gest%C3%A3o-de-Seguran%C3%A7a-e-Acesso)
-10. [Referências e Glossário](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/Refer%C3%AAncias-e-Gloss%C3%A1rio)
+5. [Guia de Instalação e Configuração](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/5.-Guia-de-Instala%C3%A7%C3%A3o-e-Configura%C3%A7%C3%A3o)
+6. [Histórico de Versões (Changelog)](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/6.-Changelog)
+7. [Manual do Usuário](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/7.-Manual-do-Usu%C3%A1rio)
+8. [Gestão de Segurança e Acesso](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/8.-Gest%C3%A3o-de-Seguran%C3%A7a-e-Acesso)
+9. [Referências e Glossário](https://github.com/equipeAdalove/API-SEMESTRE2/wiki/9.-Refer%C3%AAncias-e-Gloss%C3%A1rio)
 
 
 
